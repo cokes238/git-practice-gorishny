@@ -1,0 +1,53 @@
+Шпаргалка по Git (Gorishni)
+Основные команды
+Настройка
+bash
+git config --global user.name "Gorishni"
+git config --global user.email "cokes238@gmail.com"
+Создание
+bash
+git init -b main          # создать репозиторий
+git clone <url>           # склонировать репозиторий
+Работа с файлами
+bash
+git status                # проверить статус
+git add .                 # добавить все файлы
+git commit -m "текст"     # создать коммит
+История
+bash
+git log --oneline         # краткая история
+git show <хэш>            # детали коммита
+Ветки
+bash
+git switch -c <ветка>     # создать и переключиться
+git switch <ветка>        # переключиться
+git branch                # список веток
+git branch -d <ветка>     # удалить ветку
+Удалённый репозиторий
+bash
+git remote add origin <url>      # подключить репозиторий
+git push -u origin main         # отправить main
+git push --set-upstream origin <ветка>  # отправить новую ветку
+git pull                       # получить изменения
+git fetch --prune              # очистить список веток
+Примеры из работы
+bash
+# Подключение Github
+git remote add origin https://github.com/project/cokes238/lab2.git
+
+# Отправка ветки
+git push --set-upstream origin feature
+
+# Обновление после слияния
+git switch main
+git pull
+
+# Удаление ветки
+git branch -D feature
+Полезное
+bash
+# Игнорирование
+echo "bin/\nobj/\n.vs/" > .gitignore
+
+# Просмотр изменений
+git diff <файл>
